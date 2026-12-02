@@ -13,7 +13,7 @@
 
 <p>
   <a href="https://github.com/LingyiChen-AI?tab=followers"><img src="https://img.shields.io/github/followers/LingyiChen-AI?label=FOLLOWERS&style=for-the-badge&color=7C3AED&labelColor=0D1117&logo=github" /></a>
-  <!-- TOTAL_STARS_BADGE_START --><img src="https://img.shields.io/badge/%E2%98%85%20TOTAL%20STARS-7.2k%2B-F59E0B?style=for-the-badge&labelColor=0D1117" /><!-- TOTAL_STARS_BADGE_END -->
+  <!-- TOTAL_STARS_BADGE_START --><img src="https://img.shields.io/badge/%E2%98%85%20TOTAL%20STARS-7.3k%2B-F59E0B?style=for-the-badge&labelColor=0D1117" /><!-- TOTAL_STARS_BADGE_END -->
   <img src="https://img.shields.io/badge/%E2%97%86%20VIBE%20CODING-ENGAGED-00F0FF?style=for-the-badge&labelColor=0D1117" />
   <img src="https://komarev.com/ghpvc/?username=LingyiChen-AI&style=for-the-badge&color=10B981&labelColor=0D1117&label=VIEWS" />
 </p>
@@ -38,7 +38,7 @@ const chenhao = {
 > **`▹`** 🧠 **Vibe Coding 深度实践者** — 从零用 Claude Code 搭建完整产品，代表作 [`vibe-coding`](https://github.com/LingyiChen-AI/vibe-coding)
 > **`▹`** 🤖 **AI 应用 / Agent 架构** — 专注 LLM × 工作流 × Skill System × MCP
 > **`▹`** 🧰 **全栈工程** — Next.js / Node / Python / K8s，端到端交付
-> **`▹`** 🌱 <!-- STATS_LINE_START -->开源 **73** 仓库，累计 **7.2k+** stars<!-- STATS_LINE_END -->，代表作均已 Docker 一键部署
+> **`▹`** 🌱 <!-- STATS_LINE_START -->开源 **74** 仓库，累计 **7.3k+** stars<!-- STATS_LINE_END -->，代表作均已 Docker 一键部署
 
 <br/>
 
@@ -135,6 +135,15 @@ const chenhao = {
 </tr>
 <tr>
 <td width="50%" align="center">
+  <a href="https://github.com/LingyiChen-AI/huiyi">
+    <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/huiyi" width="100%" />
+  </a>
+  <p>🚀 <b>huiyi</b> · 会译：Windows 上的 AI 会议助手——实时字幕与翻译、发言人区分、AI 纪要、同声传译<br/>
+  <img src="https://img.shields.io/github/stars/LingyiChen-AI/huiyi?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
+  <img src="https://img.shields.io/badge/C#-7C3AED?style=flat-square"/>
+  </p>
+</td>
+<td width="50%" align="center">
   <a href="https://github.com/LingyiChen-AI/Mako">
     <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/Mako" width="100%" />
   </a>
@@ -142,15 +151,6 @@ const chenhao = {
   <img src="https://img.shields.io/github/stars/LingyiChen-AI/Mako?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Canvas-FF6F61?style=flat-square"/>
-  </p>
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/LingyiChen-AI/huiyi">
-    <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/huiyi" width="100%" />
-  </a>
-  <p>🚀 <b>huiyi</b> · 会译：Windows 上的 AI 会议助手——实时字幕与翻译、发言人区分、AI 纪要、同声传译<br/>
-  <img src="https://img.shields.io/github/stars/LingyiChen-AI/huiyi?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
-  <img src="https://img.shields.io/badge/C#-7C3AED?style=flat-square"/>
   </p>
 </td>
 </tr>
