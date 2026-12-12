@@ -38,7 +38,7 @@ const chenhao = {
 > **`▹`** 🧠 **Vibe Coding 深度实践者** — 从零用 Claude Code 搭建完整产品，代表作 [`vibe-coding`](https://github.com/LingyiChen-AI/vibe-coding)
 > **`▹`** 🤖 **AI 应用 / Agent 架构** — 专注 LLM × 工作流 × Skill System × MCP
 > **`▹`** 🧰 **全栈工程** — Next.js / Node / Python / K8s，端到端交付
-> **`▹`** 🌱 <!-- STATS_LINE_START -->开源 **75** 仓库，累计 **7.5k+** stars<!-- STATS_LINE_END -->，代表作均已 Docker 一键部署
+> **`▹`** 🌱 <!-- STATS_LINE_START -->开源 **78** 仓库，累计 **7.5k+** stars<!-- STATS_LINE_END -->，代表作均已 Docker 一键部署
 
 <br/>
 
@@ -105,7 +105,7 @@ const chenhao = {
   <a href="https://github.com/LingyiChen-AI/huiyi">
     <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/huiyi" width="100%" />
   </a>
-  <p>🚀 <b>huiyi</b> · 会译：Windows 上的 AI 会议助手——实时字幕与翻译、发言人区分、AI 纪要、同声传译<br/>
+  <p>🚀 <b>huiyi</b> · HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & <br/>
   <img src="https://img.shields.io/github/stars/LingyiChen-AI/huiyi?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
   <img src="https://img.shields.io/badge/C#-7C3AED?style=flat-square"/>
   </p>
