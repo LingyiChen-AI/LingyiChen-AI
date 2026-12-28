@@ -92,6 +92,15 @@ const chenhao = {
 </tr>
 <tr>
 <td width="50%" align="center">
+  <a href="https://github.com/LingyiChen-AI/huiyi">
+    <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/huiyi" width="100%" />
+  </a>
+  <p>🚀 <b>huiyi</b> · HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & <br/>
+  <img src="https://img.shields.io/github/stars/LingyiChen-AI/huiyi?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
+  <img src="https://img.shields.io/badge/C#-7C3AED?style=flat-square"/>
+  </p>
+</td>
+<td width="50%" align="center">
   <a href="https://github.com/LingyiChen-AI/comfyui-workflow-skill">
     <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/comfyui-workflow-skill" width="100%" />
   </a>
@@ -99,15 +108,6 @@ const chenhao = {
   <img src="https://img.shields.io/github/stars/LingyiChen-AI/comfyui-workflow-skill?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
   <img src="https://img.shields.io/badge/ComfyUI-000?style=flat-square"/>
   <img src="https://img.shields.io/badge/AIGC-F59E0B?style=flat-square"/>
-  </p>
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/LingyiChen-AI/huiyi">
-    <img src="https://opengraph.githubassets.com/1/LingyiChen-AI/huiyi" width="100%" />
-  </a>
-  <p>🚀 <b>huiyi</b> · HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & <br/>
-  <img src="https://img.shields.io/github/stars/LingyiChen-AI/huiyi?style=flat-square&color=F59E0B&labelColor=0D1117&label=%E2%98%85"/>
-  <img src="https://img.shields.io/badge/C#-7C3AED?style=flat-square"/>
   </p>
 </td>
 </tr>
